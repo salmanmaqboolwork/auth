@@ -1,0 +1,28 @@
+@config "../tailwind.config.ts";
+@import "tailwindcss";
+
+:root {
+  --primary: 220 90% 56%;
+  --background: 0 0% 100%;
+  --text: 222 47% 11%;
+}
+
+.dark {
+  --background: 222 47% 11%;
+  --text: 0 0% 100%;
+  --primary: 217 91% 60%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: hsl(var(--background));
+  color: hsl(var(--text));
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
